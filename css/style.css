@@ -1,23 +1,24 @@
-/*! Bricolage Grotesque + Manrope inspired minimal CSS */
+/*! Gambhir Power Zone - EV Solutions Website CSS */
 
-/* Variables */
+/* Variables - Green theme for eco-friendly EV business */
 :root {
-  --primary: #e94560;
-  --secondary: #0f0f23;
-  --accent: #00d4aa;
+  --primary: #10b981;      /* Green - eco friendly */
+  --secondary: #059669;    /* Darker green */
+  --accent: #f59e0b;       /* Amber accent */
   --light: #f8f9fa;
-  --dark: #1a1a2e;
-  --text: #333333;
+  --dark: #0f172a;
+  --text: #1e293b;
+  --light-bg: #f1f5f9;
 }
 
-/* Fonts @import would go here, using preconnected fonts from HTML */
+/* Fonts */
 
 /* Reset */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
   font-family: 'Manrope', sans-serif;
-  background: var(--light);
+  background: var(--light-bg);
   color: var(--text);
   line-height: 1.6;
 }
@@ -27,7 +28,7 @@ body {
   position: fixed;
   top: 0;
   width: 100%;
-  background: var(--secondary);
+  background: var(--dark);
   padding: 1rem 2rem;
   z-index: 100;
 }
@@ -35,7 +36,7 @@ body {
   font-family: 'Bricolage Grotesque', sans-serif;
   font-weight: 600;
   font-size: 1.5rem;
-  color: var(--accent);
+  color: var(--primary);
   margin-right: auto;
 }
 .nav-links {
@@ -49,7 +50,7 @@ body {
   font-weight: 500;
   transition: color 0.3s;
 }
-.nav-links a:hover { color: var(--accent); }
+.nav-links a:hover { color: var(--primary); }
 
 /* Hero */
 .hero {
@@ -63,22 +64,29 @@ body {
 .hero-content {
   max-width: 600px;
   text-align: center;
+  margin-bottom: 3rem;
 }
 .hero-content h1 {
   font-family: 'Bricolage Grotesque', sans-serif;
   font-weight: 700;
   font-size: 2.5rem;
-  color: var(--secondary);
+  color: var(--dark);
   margin-bottom: 1rem;
   line-height: 1.2;
 }
 .hero-content p {
-  color: #666;
+  color: #475569;
   margin-bottom: 2rem;
   font-size: 1.1rem;
 }
 .hero-image { text-align: center; }
-.hero-svg { max-width: 100%; height: auto; }
+.hero-img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
 
 /* Sections */
 .section {
@@ -94,11 +102,11 @@ body {
   font-family: 'Bricolage Grotesque', sans-serif;
   font-weight: 600;
   font-size: 2rem;
-  color: var(--secondary);
+  color: var(--dark);
   margin-bottom: 0.5rem;
 }
 .section-header p {
-  color: #666;
+  color: #64748b;
   font-size: 1.1rem;
 }
 
@@ -110,15 +118,16 @@ body {
   margin-top: 2rem;
 }
 .vehicle-card {
-  background: var(--white);
+  background: #fff;
   padding: 1.5rem;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.05);
   transition: transform 0.3s;
+  border-top: 4px solid var(--primary);
 }
 .vehicle-card:hover { transform: translateY(-4px); }
 .vehicle-card h3 { margin-bottom: 0.5rem; color: var(--primary); }
-.vehicle-card p { color: #666; font-size: 0.9rem; }
+.vehicle-card p { color: #64748b; font-size: 0.9rem; }
 
 /* Batteries Grid */
 .batteries-grid {
@@ -128,13 +137,14 @@ body {
   margin-top: 2rem;
 }
 .battery-card {
-  background: var(--white);
+  background: #fff;
   padding: 1.5rem;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-top: 4px solid var(--primary);
 }
 .brands-logos { margin-top: 2rem; text-align: center; }
-.brands-logos p { margin-bottom: 1rem; color: #666; }
+.brands-logos p { margin-bottom: 1rem; color: #64748b; }
 .brands-logos .logos { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
 .brands-logos span {
   display: inline-block;
@@ -154,10 +164,11 @@ body {
   margin-top: 2rem;
 }
 .service-card {
-  background: var(--white);
+  background: #fff;
   padding: 1.5rem;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-top: 4px solid var(--primary);
   text-align: center;
 }
 
@@ -169,12 +180,13 @@ body {
   margin-top: 2rem;
 }
 .finance-card {
-  background: var(--white);
+  background: #fff;
   padding: 1.5rem;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-  text-align: center;
   border-top: 4px solid var(--primary);
+  text-align: center;
+  background: var(--light-bg);
 }
 
 /* About */
@@ -190,7 +202,7 @@ body {
   font-family: 'Bricolage Grotesque', sans-serif;
   font-weight: 600;
   font-size: 2rem;
-  color: var(--secondary);
+  color: var(--dark);
   margin-bottom: 1rem;
 }
 .about-image svg { max-width: 100%; height: auto; }
@@ -209,7 +221,7 @@ body {
   display: flex;
   align-items: center;
   gap: 1rem;
-  color: #555;
+  color: #475569;
 }
 .contact-item svg { flex-shrink: 0; }
 .contact-item h3 { margin-bottom: 0.5rem; color: var(--primary); font-size: 0.9rem; }
@@ -219,7 +231,7 @@ body {
   width: 100%;
   padding: 0.8rem 1rem;
   margin-bottom: 1rem;
-  border: 1px solid #ddd;
+  border: 1px solid #cbd5e1;
   border-radius: 4px;
   font-family: 'Manrope', sans-serif;
   font-size: 1rem;
@@ -229,7 +241,7 @@ body {
 .contact-form textarea:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(233,69,96,0.15);
+  box-shadow: 0 0 0 3px rgba(16,185,129,0.15);
 }
 .contact-form .btn {
   width: 100%;
@@ -244,11 +256,11 @@ body {
   cursor: pointer;
   transition: background 0.3s;
 }
-.contact-form .btn:hover { background: #d03551; }
+.contact-form .btn:hover { background: #059669; }
 
 /* Footer */
 footer {
-  background: var(--secondary);
+  background: var(--dark);
   color: #fff;
   padding: 2rem;
   text-align: center;
@@ -260,15 +272,16 @@ footer {
   font-size: 1.2rem;
   margin-bottom: 1rem;
   display: inline-block;
+  color: var(--primary);
 }
 .footer-links a {
-  color: #fff;
+  color: #94a3b8;
   text-decoration: none;
   margin: 0 1rem;
   font-size: 0.9rem;
   transition: color 0.3s;
 }
-.footer-links a:hover { color: var(--accent); }
+.footer-links a:hover { color: var(--primary); }
 
 /* Responsive */
 @media (max-width: 768px) {
